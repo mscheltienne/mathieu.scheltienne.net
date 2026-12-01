@@ -5,6 +5,10 @@
     "mne-tools/mne-icalabel",
     "mne-tools/mne-lsl",
     "mne-tools/mne-python",
+    "mscheltienne/antio",
+    "mscheltienne/bibclean",
+    "mscheltienne/git-credit",
+    "mscheltienne/sphinxcontrib-pydantic",
     "vferat/pycrostates"
   ],
   "cardStats": ["commits", "pullRequestsMerged", "reviews", "repositories", "organizations"]
