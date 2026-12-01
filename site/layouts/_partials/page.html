@@ -22,6 +22,7 @@
           {{ with $.Params.github }}<a href="{{ . }}"><i class="fa-brands fa-github" aria-hidden="true"></i> GitHub</a>{{ end }}
           {{ with $.Params.documentation }}<a href="{{ . }}"><i class="fa-solid fa-book" aria-hidden="true"></i> Documentation</a>{{ end }}
           {{ with $.Params.pypi }}<a href="{{ . }}"><i class="fa-brands fa-python" aria-hidden="true"></i> PyPI</a>{{ end }}
+          {{ with $.Params.crates }}<a href="{{ . }}"><i class="fa-brands fa-rust" aria-hidden="true"></i> crates.io</a>{{ end }}
         </p>
         {{ end }}
       </div>
