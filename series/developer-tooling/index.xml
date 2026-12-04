@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Developer Tooling on Mathieu Scheltienne</title>
+		<link>https://mathieu.scheltienne.net/series/developer-tooling/</link>
+		<description>Recent content in Developer Tooling on Mathieu Scheltienne</description>
+		<generator>Hugo</generator>
+		<language>en-us</language>
+		
+		
+		
+			<copyright>© Mathieu Scheltienne</copyright>
+		
+		
+			<lastBuildDate>Wed, 01 Apr 2026 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="https://mathieu.scheltienne.net/series/developer-tooling/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>git-credit</title>
+				<link>https://mathieu.scheltienne.net/open-source-projects/developer-tooling/git-credit/</link>
+				<pubDate>Wed, 01 Apr 2026 00:00:00 +0000</pubDate>
+				<guid>https://mathieu.scheltienne.net/open-source-projects/developer-tooling/git-credit/</guid>
+				<description>&lt;p&gt;When a pull request is squash-merged, its commits collapse into one, and every line is credited to a single author, whoever else contributed to it. &lt;code&gt;git-credit&lt;/code&gt; walks the history of a repository, detects squash merges, and splits each one among the authors of the pull request&amp;rsquo;s commits, in proportion to the lines each of them changed. Generated or vendored files can be excluded from the count.&lt;/p&gt;&#xA;&lt;p&gt;Written in Rust, it is distributed through &lt;a href=&#34;https://crates.io/crates/git-credit&#34;  class=&#34;external-link&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;crates.io&lt;/a&gt;, a &lt;a href=&#34;https://github.com/mscheltienne/homebrew-tap&#34;  class=&#34;external-link&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Homebrew tap&lt;/a&gt; and pre-built binaries for Linux, macOS and Windows.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>sphinxcontrib-pydantic</title>
+				<link>https://mathieu.scheltienne.net/open-source-projects/developer-tooling/sphinxcontrib-pydantic/</link>
+				<pubDate>Thu, 01 Jan 2026 00:00:00 +0000</pubDate>
+				<guid>https://mathieu.scheltienne.net/open-source-projects/developer-tooling/sphinxcontrib-pydantic/</guid>
+				<description>&lt;p&gt;&lt;a href=&#34;https://github.com/mansenfranzen/autodoc_pydantic&#34;  class=&#34;external-link&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;autodoc_pydantic&lt;/a&gt; is widely used to document &lt;a href=&#34;https://docs.pydantic.dev/&#34;  class=&#34;external-link&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Pydantic&lt;/a&gt; models in &lt;a href=&#34;https://www.sphinx-doc.org/&#34;  class=&#34;external-link&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Sphinx&lt;/a&gt;, but it is now unmaintained and incompatible with Sphinx 9.0.&lt;/p&gt;&#xA;&lt;p&gt;&lt;code&gt;sphinxcontrib-pydantic&lt;/code&gt; is its replacement, in the &lt;code&gt;sphinxcontrib&lt;/code&gt; namespace. It is not a 1:1 match, but it documents Pydantic models and settings in a similar fashion, through &lt;code&gt;sphinx.ext.autodoc&lt;/code&gt; or its own &lt;code&gt;pydantic-model&lt;/code&gt; and &lt;code&gt;pydantic-settings&lt;/code&gt; directives, and targets the modern stack only: Sphinx 9.0+ and Pydantic v2+.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>bibclean</title>
+				<link>https://mathieu.scheltienne.net/open-source-projects/developer-tooling/bibclean/</link>
+				<pubDate>Sat, 01 Oct 2022 00:00:00 +0000</pubDate>
+				<guid>https://mathieu.scheltienne.net/open-source-projects/developer-tooling/bibclean/</guid>
+				<description>&lt;p&gt;&lt;code&gt;bibclean&lt;/code&gt; rewrites a &lt;code&gt;.bib&lt;/code&gt; file into a canonical style and reports what it cannot rewrite, so that a bibliography stays readable in review and builds without surprises with &lt;a href=&#34;https://pybtex.org/&#34;  class=&#34;external-link&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;pybtex&lt;/a&gt; and &lt;a href=&#34;https://github.com/mcmtroffaes/sphinxcontrib-bibtex&#34;  class=&#34;external-link&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;sphinxcontrib-bibtex&lt;/a&gt;. Comments, &lt;code&gt;@string&lt;/code&gt; macros, &lt;code&gt;@preamble&lt;/code&gt; blocks and unknown entry types are preserved, and a file with a block that cannot be parsed is reported and never rewritten.&lt;/p&gt;&#xA;&lt;p&gt;It started as a small cleaner for the bibliographies fed to Sphinx documentation builds, and reached version 1.0 in October 2026.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>
